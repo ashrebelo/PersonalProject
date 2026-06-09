@@ -1,0 +1,20 @@
+/* WELCOME SECTION
+--------------------------------------------------------------- */
+#welcome-sec {
+  background-color: rgb(79, 119, 120);
+  margin: 20px;
+  padding: 5px;
+  display: flex;
+  border-radius: 5px;
+}
+
+#welcome-sec img {
+  margin: 10px;
+}
+
+/* ABOUT US SECTION
+------------------------------------------------------------- */
+
+#about-us {
+  margin-bottom: 50px;
+}
