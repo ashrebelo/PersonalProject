@@ -1,0 +1,90 @@
+/* DEFAULT FOR ALL PAGES
+----------------------------------------------------------
+---------------------------------------------------------- */
+/* 
+BODY
+---------------------------------------------------------- */
+body {
+  background-color:antiquewhite
+}
+
+
+/* 
+HEADER 
+------------------------------------------------------------*/
+header {
+  background-color:cadetblue;
+}
+
+h1, h2, h3, footer {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
+
+
+/* 
+NAV
+------------------------------------------------------------ */
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+}
+
+nav li {
+  padding: 1em;
+}
+
+nav a {
+  color: aliceblue;
+  text-decoration: none;
+  padding: 3px;
+}
+
+nav a:hover {
+  border: 1px solid white;
+  padding: 3px;
+}
+
+
+/* FOOTER
+------------------------------------------------------------ */
+/* Used to fix footer to bottom of site */
+/* https://www.w3schools.com/howto/howto_css_fixed_footer.asp */
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: cadetblue;
+}
+/* ------------------------------------------------------------
+--------------------------------------------------------------- */
+
+
+/* MEDIA
+----------------------------------------------------------------
+----------------------------------------------------------------*/
+
+@media (max-width: 700px) {
+  .dog-sec {
+    display: flex;
+    flex-direction: column;
+  }
+  #welcome-sec {
+    display: flex;
+    flex-direction: column;
+  }
+
+  p {
+    font-size: 32px;
+  }
+}
+
+/* ------------------------------------------------------------
+--------------------------------------------------------------- */
