@@ -22,3 +22,65 @@ h3 {
 .dog-sec p {
   color: white;
 }
+
+/* SEARCH PAGE
+--------------------------------------------------------------- */
+#searchSec {
+  margin: 20px;
+  padding: 20px;
+  background-color: rgb(79, 119, 120);
+  border-radius: 5px;
+}
+
+#breedSearchForm label {
+  color: antiquewhite;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+#breedSearchControls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#breedSearchControls input {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+#breedSearchControls button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  background-color: antiquewhite;
+  color: rgb(79, 119, 120);
+  font-weight: 600;
+}
+
+#searchMessage {
+  color: white;
+  margin: 12px 0 0;
+}
+
+#searchResults {
+  margin: 20px;
+}
+
+#breedResultCard {
+  background-color: rgb(79, 119, 120);
+  border-radius: 5px;
+  padding: 20px;
+  color: white;
+}
+
+#breedResultCard img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin: 10px 0;
+}
